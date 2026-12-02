@@ -1,0 +1,159 @@
+Item,Category,Normal Price,Specialty Merchant,Specialty Price
+Hearty Durian,Fruits,15,,
+Palm Fruit,Fruits,4,,
+Wildberry,Fruits,3,,
+Hydromelon,Fruits,4,,
+Spicy Pepper,Fruits,3,,
+Voltfruit,Fruits,4,,
+Fleet-Lotus Seeds,Fruits,5,,
+Mighty Bananas,Fruits,5,,
+Big Hearty Truffle,Mushrooms,15,,
+Hearty Truffle,Mushrooms,6,,
+Endura Shroom,Mushrooms,6,,
+Hylian Shroom,Mushrooms,3,,
+Stamella Shroom,Mushrooms,5,,
+Chillshroom,Mushrooms,4,,
+Sunshroom,Mushrooms,4,,
+Zapshroom,Mushrooms,4,,
+Rushroom,Mushrooms,3,,
+Razorshroom,Mushrooms,5,,
+Ironshroom,Mushrooms,5,,
+Silent Shroom,Mushrooms,3,,
+Big Hearty Radish,Plants,15,,
+Hearty Radish,Plants,8,,
+Endura Carrot,Plants,30,,
+Hyrule Herb,Plants,3,,
+Swift Carrot,Plants,4,,
+Fortified Pumpkin,Plants,5,,
+Cool Safflina,Plants,3,,
+Warm Safflina,Plants,3,,
+Electric Safflina,Plants,3,,
+Swift Violet,Plants,10,,
+Mighty Thistle,Plants,5,,
+Armoranth,Plants,5,,
+Blue Nightshade,Plants,4,,
+Silent Princess,Plants,40,,
+Wood,Plants,2,,
+Raw Gourmet Meat,Meat,35,Stable: Merchant Ettu,87
+Raw Whole Bird,Meat,35,Stable: Merchant Ettu,87
+Raw Prime Meat,Meat,15,Stable: Merchant Ettu,37
+Raw Bird Thigh,Meat,15,Stable: Merchant Ettu,37
+Raw Meat,Meat,8,Stable: Merchant Ettu,20
+Raw Bird Drumstick,Meat,8,Stable: Merchant Ettu,20
+Courser Bee Honey,Miscellaneous,10,Stable: Merchant Bena,25
+Hylian Rice,Miscellaneous,3,Stable: Merchant Bena,7
+Bird Egg,Miscellaneous,3,Stable: Merchant Bena,7
+Tabantha Wheat,Miscellaneous,3,Stable: Merchant Bena,7
+Fresh Milk,Miscellaneous,3,Stable: Merchant Bena,7
+Acorn,Miscellaneous,2,Stable: Merchant Bena,5
+Chickaloo Tree Nut,Miscellaneous,3,Stable: Merchant Bena,7
+Cane Sugar,Miscellaneous,3,Stable: Merchant Bena,7
+Goat Butter,Miscellaneous,3,Stable: Merchant Bena,7
+Goron Spice,Miscellaneous,4,Stable: Merchant Bena,10
+Rock Salt,Miscellaneous,2,Stable: Merchant Bena,5
+Monster Extract,Miscellaneous,3,Stable: Merchant Bena,7
+Hearty Salmon,Fish,10,,
+Hearty Blueshell Snail,Fish,15,,
+Hearty Bass,Fish,18,,
+Hyrule Bass,Fish,6,,
+Staminoka Bass,Fish,18,,
+Chillfin Trout,Fish,6,,
+Sizzlefin Trout,Fish,6,,
+Voltfin Trout,Fish,6,,
+Stealthfin Trout,Fish,10,,
+Mighty Carp,Fish,10,,
+Armored Carp,Fish,10,,
+Sanke Carp,Fish,20,,
+Mighty Porgy,Fish,10,,
+Armored Porgy,Fish,10,,
+Sneaky River Snail,Fish,6,,
+Razorclaw Crab,Fish,8,,
+Ironshell Crab,Fish,8,,
+Bright-Eyed Crab,Fish,10,,
+Winterwing Butterfly,Critters,2,Stable: Merchant Monda,5
+Summerwing Butterfly,Critters,2,Stable: Merchant Monda,5
+Thunderwing Butterfly,Critters,2,Stable: Merchant Monda,5
+Smotherwing Butterfly,Critters,2,Stable: Merchant Monda,5
+Cold Darner,Critters,2,Stable: Merchant Monda,5
+Warm Darner,Critters,2,Stable: Merchant Monda,5
+Electric Darner,Critters,2,Stable: Merchant Monda,5
+Restless Cricket,Critters,2,Stable: Merchant Monda,5
+Bladed Rhino Beetle,Critters,4,Stable: Merchant Monda,10
+Rugged Rhino Beetle,Critters,4,Stable: Merchant Monda,10
+Energetic Rhino Beetle,Critters,30,Stable: Merchant Monda,75
+Sunset Firefly,Critters,2,Stable: Merchant Monda,5
+Hot-Footed Frog,Critters,2,Stable: Merchant Monda,5
+Tireless Frog,Critters,20,Stable: Merchant Monda,50
+Hightail Lizard,Critters,2,Stable: Merchant Monda,5
+Hearty Lizard,Critters,20,Stable: Merchant Monda,50
+Fireproof Lizard,Critters,5,Stable: Merchant Monda,15
+Flint,Stones,5,Stable: Merchant Dayfah,12
+Amber,Stones,30,Stable: Merchant Dayfah,75
+Opal,Stones,60,Stable: Merchant Dayfah,150
+Luminous Stone,Stones,70,Stable: Merchant Dayfah,175
+Topaz,Stones,180,Stable: Merchant Dayfah,450
+Ruby,Stones,210,Stable: Merchant Dayfah,525
+Sapphire,Stones,260,Stable: Merchant Dayfah,650
+Diamond,Stones,500,Stable: Merchant Dayfah,1250
+Bokoblin Horn,Monster Parts,3,Stable: Merchant Segimo,7
+Bokoblin Fang,Monster Parts,8,Stable: Merchant Segimo,20
+Bokoblin Guts,Monster Parts,20,Stable: Merchant Segimo,50
+Moblin Horn,Monster Parts,5,Stable: Merchant Segimo,12
+Moblin Fang,Monster Parts,12,Stable: Merchant Segimo,30
+Moblin Guts,Monster Parts,25,Stable: Merchant Segimo,62
+Lizalfos Horn,Monster Parts,10,Stable: Merchant Segimo,25
+Lizalfos Talon,Monster Parts,15,Stable: Merchant Segimo,37
+Lizalfos Tail,Monster Parts,28,Stable: Merchant Segimo,70
+Icy Lizalfos Tail,Monster Parts,35,Stable: Merchant Segimo,87
+Red Lizalfos Tail,Monster Parts,35,Stable: Merchant Segimo,87
+Yellow Lizalfos Tail,Monster Parts,35,Stable: Merchant Segimo,87
+Lynel Horn,Monster Parts,40,Stable: Merchant Segimo,100
+Lynel Hoof,Monster Parts,50,Stable: Merchant Segimo,125
+Lynel Guts,Monster Parts,200,Stable: Merchant Segimo,500
+Chuchu Jelly,Monster Parts,5,Stable: Merchant Segimo,12
+White Chuchu Jelly,Monster Parts,10,Stable: Merchant Segimo,25
+Red Chuchu Jelly,Monster Parts,10,Stable: Merchant Segimo,25
+Yellow Chuchu Jelly,Monster Parts,10,Stable: Merchant Segimo,25
+Keese Wing,Monster Parts,2,Stable: Merchant Segimo,5
+Ice Keese Wing,Monster Parts,6,Stable: Merchant Segimo,15
+Fire Keese Wing,Monster Parts,6,Stable: Merchant Segimo,15
+Electric Keese Wing,Monster Parts,6,Stable: Merchant Segimo,15
+Keese Eyeball,Monster Parts,20,Stable: Merchant Segimo,50
+Octorok Tentacle,Monster Parts,10,Stable: Merchant Segimo,25
+Octorok Eyeball,Monster Parts,25,Stable: Merchant Segimo,62
+Octo Balloon,Monster Parts,5,Stable: Merchant Segimo,12
+Molduga Fin,Monster Parts,30,Stable: Merchant Segimo,75
+Molduga Guts,Monster Parts,110,Stable: Merchant Segimo,275
+Hinox Toenail,Monster Parts,20,Stable: Merchant Segimo,50
+Hinox Tooth,Monster Parts,35,Stable: Merchant Segimo,87
+Hinox Guts,Monster Parts,80,Stable: Merchant Segimo,200
+Ancient Screw,Ancient Parts,12,Stable: Merchant Cherla,30
+Ancient Spring,Ancient Parts,15,Stable: Merchant Cherla,37
+Ancient Gear,Ancient Parts,30,Stable: Merchant Cherla,75
+Ancient Shaft,Ancient Parts,40,Stable: Merchant Cherla,100
+Ancient Core,Ancient Parts,80,Stable: Merchant Cherla,200
+Giant Ancient Core,Ancient Parts,200,Stable: Merchant Cherla,500
+Guardian Claw,DLC Ancient Parts,,,
+High-Yield Ancient Furnace,DLC Ancient Parts,,,
+Robbie's Maintenance Oil,DLC Ancient Parts,,,
+Robbie's Machine Lubricant,DLC Ancient Parts,,,
+Robbie's Curing Agent,DLC Ancient Parts,,,
+Guardian Trophy,Trophies/Reports,,,
+Molduga Trophy,Trophies/Reports,,,
+Stone Talus Trophy,Trophies/Reports,,,
+Hinox Trophy,Trophies/Reports,,,
+Lynel Trophy,Trophies/Reports,,,
+Moblin Trophy,Trophies/Reports,,,
+Wizzrobe Trophy,Trophies/Reports,,,
+Bokoblin Trophy,Trophies/Reports,,,
+Lizalfos Trophy,Trophies/Reports,,,
+Chuchu Trophy,Trophies/Reports,,,
+Keese Trophy,Trophies/Reports,,,
+Octorok Trophy,Trophies/Reports,,,
+Stone Pebblit Trophy,Trophies/Reports,,,
+Report: Monster Ecology,Trophies/Reports,,,
+Report: Relic Analysis,Trophies/Reports,,,
+Report: Battle Records,Trophies/Reports,,,
+Report: Material Properties,Trophies/Reports,,,
+Report: Vicious Monsters,Trophies/Reports,,,
+Report: Hidden Battles,Trophies/Reports,,,
